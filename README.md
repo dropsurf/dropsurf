@@ -1,16 +1,29 @@
-## Hi there 👋
+# DropSurf
 
-<!--
-**dropsurf/dropsurf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A mobile browser with Chrome extensions, built for people who actually
+use Web3 on their phones.
 
-Here are some ideas to get you started:
+Most airdrop and testnet work happens on mobile, but wallet extensions
+were made for desktop. DropSurf is my attempt to close that gap:
+extensions that open from the bottom bar, wallet connect that works in
+mobile mode, and a simple list for daily tasks so nothing gets lost
+between tabs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Status
+
+In development. Design preview stage — no public release yet.
+Progress updates will land here as the browser takes shape.
+
+## Building
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| [dropsurf-browser](https://github.com/dropsurf/dropsurf-browser) | Android browser based on Chromium, with Chrome extension support | In development |
+
+## Background
+
+I come from crypto trading and Web3 research, and I spend most of my
+time testing airdrops and new protocols on mobile. DropSurf is the
+browser I wanted for that work, so I'm building it.
+
+Follow along if mobile Web3 tooling interests you.
